@@ -1,0 +1,262 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║          EJECUTAR TRADUCTOR MAM SIN ERRORES - GUÍA RÁPIDA                 ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════
+OPCIÓN 1: MÁS FÁCIL - Ejecutar con archivo .bat
+═══════════════════════════════════════════════════════════════════════════
+
+1. En tu carpeta Traductor, busca el archivo: EJECUTAR.bat
+
+2. Haz doble clic en EJECUTAR.bat
+
+3. Se abrirá una ventana negra (terminal)
+
+4. Verás algo como:
+   ✅ Iniciando servidor Flask...
+   🌍 Accede a: http://localhost:5000
+
+5. Abre tu navegador y ve a: http://localhost:5000
+
+6. ¡Listo! Tu app está funcionando
+
+7. Para detener: Presiona Ctrl+C en la ventana negra
+
+═══════════════════════════════════════════════════════════════════════════
+OPCIÓN 2: MANUAL - Ejecutar en PowerShell (Si prefieres ver todos los logs)
+═══════════════════════════════════════════════════════════════════════════
+
+1. Abre PowerShell
+
+2. Copia-Pega este comando:
+
+   cd "C:\Users\garci\OneDrive\Documentos\Archivos\Traductor" ; python app.py
+
+3. Presiona Enter
+
+4. Deberías ver:
+
+   * Running on http://127.0.0.1:5000
+   * Debug mode: on
+
+5. Abre navegador en: http://localhost:5000
+
+6. ¡Listo!
+
+7. Para detener: Presiona Ctrl+C
+
+═══════════════════════════════════════════════════════════════════════════
+OPCIÓN 3: CON AMBIENTE VIRTUAL (Si tienes .venv)
+═══════════════════════════════════════════════════════════════════════════
+
+1. Abre PowerShell
+
+2. Ejecuta esto:
+
+   cd "C:\Users\garci\OneDrive\Documentos\Archivos\Traductor"
+   .\.venv\Scripts\Activate.ps1
+   python app.py
+
+3. Verás: (.venv) al inicio de la línea
+
+4. Abre navegador en: http://localhost:5000
+
+═══════════════════════════════════════════════════════════════════════════
+¿QUÉ VAS A VER EN EL NAVEGADOR?
+═══════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│  🌿 TRADUCTOR MAM 🌿                                        │
+│                                                             │
+│  [🔄 Auto]  [🇪🇸 ES]  [🌿 MAM]  [🇺🇸 EN]                      │
+│                                                             │
+│  [__________________ Escribe aquí ________________]           │
+│                                                             │
+│  [🚀 TRADUCIR AHORA]                                        │
+│                                                             │
+│  ┌─────────────────────────────────────────────────────┐   │
+│  │ 🇪🇸 ESPAÑOL        │  🌿 MAM          │  🇺🇸 INGLÉS     │   │
+│  │ La traducción,   │  Traducción,    │  Translation, │   │
+│  │ [🔊]            │  [🔊]           │  [🔊]        │   │
+│  └─────────────────────────────────────────────────────┘   │
+│                                                             │
+│  [ℹ️ CRÉDITOS]                                              │
+└─────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+FUNCIÓN DE CADA BOTÓN
+═══════════════════════════════════════════════════════════════════════════
+
+🔄 AUTO → Detecta automáticamente el idioma
+🇪🇸 ES  → Traduce DESDE español
+🌿 MAM  → Traduce DESDE mam
+🇺🇸 EN  → Traduce DESDE inglés
+
+🚀 TRADUCIR AHORA → Hace la traducción
+
+🔊 (Botón rojo) → Reproduce audio en ese idioma
+
+ℹ️ CRÉDITOS → Muestra información del desarrollador
+
+═══════════════════════════════════════════════════════════════════════════
+EJEMPLOS QUE PUEDES PROBAR
+═══════════════════════════════════════════════════════════════════════════
+
+Ejemplo 1 - Español a Mam:
+   1. Presiona: [🇪🇸 ES]
+   2. Escribe: "El gato"
+   3. Presiona: [🚀 TRADUCIR AHORA]
+   4. Resultado: Xyoq (mam), The cat (inglés)
+   5. Presiona: [🔊] en área MAM para escuchar
+
+Ejemplo 2 - Inglés a Español:
+   1. Presiona: [🇺🇸 EN]
+   2. Escribe: "The dog"
+   3. Presiona: [🚀 TRADUCIR AHORA]
+   4. Resultado: El perro (español), Xyoq (mam)
+   5. Presiona: [🔊] en área ESPAÑOL para escuchar
+
+Ejemplo 3 - Auto detectar:
+   1. Presiona: [🔄 AUTO]
+   2. Escribe: "El agua"
+   3. Presiona: [🚀 TRADUCIR AHORA]
+   4. Auto detecta que es español y traduce
+
+═══════════════════════════════════════════════════════════════════════════
+SOLUCIONAR ERRORES COMUNES
+═══════════════════════════════════════════════════════════════════════════
+
+❌ ERROR: "ModuleNotFoundError: No module named 'flask'"
+✅ SOLUCIÓN:
+   pip install flask pyttsx3
+   
+❌ ERROR: "Address already in use" (Puerto 5000 ocupado)
+✅ SOLUCIÓN:
+   A. Cierra cualquier otra instancia de la app
+   B. O cambia el puerto en app.py:
+      Cambia:  app.run(debug=True, port=5000)
+      Por:     app.run(debug=True, port=5001)
+
+❌ ERROR: "No module named 'app'"
+✅ SOLUCIÓN:
+   Asegúrate de estar en la carpeta correcta:
+   cd "C:\Users\garci\OneDrive\Documentos\Archivos\Traductor"
+
+❌ ERROR: "Python no encuentra las carpetas"
+✅ SOLUCIÓN:
+   Asegúrate que existan estas carpetas:
+   - static/ (contiene css y js)
+   - templates/ (contiene html)
+   - audios/ (se crea automáticamente)
+
+═══════════════════════════════════════════════════════════════════════════
+USANDO LA APP SIN INTERNET
+═══════════════════════════════════════════════════════════════════════════
+
+✅ TRADUCCIÓN: Funciona 100% offline
+   • Usa diccionario local (238 frases)
+   • Todo en tu computadora
+   • Sin conexión a internet
+
+✅ AUDIO: Funciona 100% offline
+   • Usa síntesis de voz de Windows
+   • Genera archivo .mp3 local
+   • Sin descargar de internet
+
+✅ INTERFAZ: Funciona 100% offline
+   • Todo en tu navegador
+   • Servidor Flask local
+   • No se envía datos a internet
+
+═══════════════════════════════════════════════════════════════════════════
+CUANDO ALGO NO FUNCIONA
+═══════════════════════════════════════════════════════════════════════════
+
+Intenta estos pasos en orden:
+
+1. Verifica que Python está instalado:
+   python --version
+
+2. Verifica que estás en la carpeta correcta:
+   cd "C:\Users\garci\OneDrive\Documentos\Archivos\Traductor"
+   dir app.py
+
+3. Verifica que Flask está instalado:
+   pip install flask pyttsx3
+
+4. Prueba ejecutar:
+   python app.py
+
+5. Abre navegador en:
+   http://localhost:5000
+
+6. Si sigue sin funcionar:
+   • Reinicia PowerShell
+   • Reinicia la computadora
+   • Verifica que no hay otra app en puerto 5000
+
+═══════════════════════════════════════════════════════════════════════════
+ARCHIVOS QUE NECESITAS
+═══════════════════════════════════════════════════════════════════════════
+
+OBLIGATORIOS:
+✅ app.py
+✅ diccionario.py
+✅ traductor.py
+✅ audio.py
+✅ detector_idioma.py
+
+CARPETAS:
+✅ templates/
+   └── index.html
+
+✅ static/
+   ├── style.css
+   └── script.js
+
+✅ audios/ (se crea automáticamente)
+
+═══════════════════════════════════════════════════════════════════════════
+COMANDOS RÁPIDOS DE REFERENCIA
+═══════════════════════════════════════════════════════════════════════════
+
+Instalar dependencias por primera vez:
+   pip install flask pyttsx3
+
+Ejecutar la app:
+   python app.py
+
+Ejecutar con ambiente virtual:
+   .\.venv\Scripts\Activate.ps1
+   python app.py
+
+Verificar que todo funciona:
+   python -c "from app import app; print('✅ OK')"
+
+Detener el servidor:
+   Presiona Ctrl+C en la terminal
+
+═══════════════════════════════════════════════════════════════════════════
+RESUMÉN
+═══════════════════════════════════════════════════════════════════════════
+
+Para ejecutar SIN ERRORES:
+
+OPCIÓN 1 (RECOMENDADA):
+   1. Haz doble clic en: EJECUTAR.bat
+   2. Abre navegador: http://localhost:5000
+   3. ¡Listo!
+
+OPCIÓN 2:
+   1. PowerShell: cd "C:\Users\garci\OneDrive\Documentos\Archivos\Traductor"
+   2. PowerShell: python app.py
+   3. Navegador: http://localhost:5000
+   4. ¡Listo!
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ ¡TODO LISTO PARA EJECUTAR SIN ERRORES!
+
+═══════════════════════════════════════════════════════════════════════════

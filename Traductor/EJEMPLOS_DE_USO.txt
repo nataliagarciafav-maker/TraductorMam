@@ -1,0 +1,227 @@
+═══════════════════════════════════════════════════════════════════════════════
+  🌿 EJEMPLOS DE USO DEL TRADUCTOR MAM
+═══════════════════════════════════════════════════════════════════════════════
+
+PESTAÑA 1: TRADUCTOR 🌿
+───────────────────────
+
+EJEMPLO 1: Saludo básico
+─────────────────────────
+Entrada: Buenos días
+Resultado:
+  Español: Buenos días
+  Mam: Saqarik
+  Inglés: Good morning
+
+EJEMPLO 2: Expresión de cortesía
+─────────────────────────────────
+Entrada: Gracias
+Resultado:
+  Español: Gracias
+  Mam: Tioxh
+  Inglés: Thank you
+
+EJEMPLO 3: Pregunta común
+──────────────────────────
+Entrada: ¿Cómo estás?
+Resultado:
+  Español: ¿Cómo estás?
+  Mam: Jantaj tza?
+  Inglés: How are you?
+
+EJEMPLO 4: Expresión de estado
+───────────────────────────────
+Entrada: Estoy bien
+Resultado:
+  Español: Estoy bien
+  Mam: Winaq tajin
+  Inglés: I am fine
+
+EJEMPLO 5: Despedida
+─────────────────────
+Entrada: Adiós
+Resultado:
+  Español: Adiós
+  Mam: Tx'oxh
+  Inglés: Goodbye
+
+═══════════════════════════════════════════════════════════════════════════════
+
+PESTAÑA 2: CHATBOT 💬
+────────────────────
+
+COMANDOS DISPONIBLES:
+─────────────────────
+
+1. COMANDO: hola
+   RESPUESTA: ¡Hola! Bienvenido al Traductor Mam. ¿En qué puedo ayudarte? 🌿
+
+2. COMANDO: ayuda
+   RESPUESTA: Puedo ayudarte a:
+              ✓ Traducir palabras entre Español, Mam e Inglés
+              ✓ Responder preguntas sobre la lengua Mam
+              ✓ Reproducir audio de las traducciones
+              ✓ Aprender sobre nuestra cultura
+
+3. COMANDO: diccionario
+   RESPUESTA: Tenemos 198 frases en nuestro diccionario trilingüe. 
+              Puedo traducir cualquiera de ellas correctamente.
+
+4. COMANDO: mam
+   RESPUESTA: El Mam es una lengua maya hablada por los pueblos Mam 
+              de Guatemala y es muy importante para nuestra identidad cultural. 🌿
+
+5. COMANDO: como funciona
+   RESPUESTA: 1. Escribe una frase en español, Mam o inglés
+              2. Presiona 'Traducir Ahora'
+              3. Obtendrás las traducciones automáticamente
+
+6. COMANDO: gracias
+   RESPUESTA: ¡De nada! Estoy aquí para ayudarte a preservar la lengua Mam. ❤️
+
+7. COMANDO: cultura
+   RESPUESTA: La cultura Mam es rica en tradiciones, valores familiares, 
+              respeto a la naturaleza y sabiduría ancestral. 🌍
+
+═══════════════════════════════════════════════════════════════════════════════
+
+FRASES COMPLETAS DISPONIBLES EN EL DICCIONARIO
+───────────────────────────────────────────────
+
+Grupo 1: Saludos básicos
+  • Buenos días → Saqarik
+  • Buenas tardes → Chjonte
+  • Buenas noches → Chjonte q'ij
+  • ¿Cómo estás? → Jantaj tza?
+  • Estoy bien → Winaq tajin
+
+Grupo 2: Cortesía
+  • Gracias → Tioxh
+  • Por favor → B'antioxh
+  • Disculpa → Kojtzan
+  • Adiós → Tx'oxh
+  • Bienvenido → K'ulb'il
+
+Grupo 3: Presentaciones
+  • Me llamo Juan → Juan b'iin
+  • ¿Cuál es tu nombre? → Jantaj b'iil?
+  • Mucho gusto → Utz b'il
+  • ¿Cómo te llamas? → Jantaj b'iil atz?
+
+Grupo 4: Necesidades
+  • Tengo hambre → Nchin tzaj
+  • Tengo sed → Nchin ja'
+  • Necesito ayuda → Nchin k'oj
+  • ¿Puedes ayudarme? → Atz k'oj?
+  • Entiendo → Ntzaj
+
+Grupo 5: Emociones
+  • Estoy feliz → Nchin utz
+  • Estoy triste → Nchin b'aq
+  • Estoy cansado → Nchin tzaq
+  • Estoy enfermo hoy → Nchin yaj jun q'ij
+
+Grupo 6: Clima y tiempo
+  • Hace frío → Chaj tzaj
+  • Hace calor → Q'ij tzaj
+  • Está lloviendo → Ja' tzaj
+  • El día está nublado → Q'ij k'ox
+
+Grupo 7: Educación
+  • Estoy aprendiendo Mam → Mam tzaj tajin
+  • Me gusta estudiar → Nchin b'anb'il
+  • La clase es interesante → Tnam utz
+  • Voy a estudiar ahora → Ntoq' tzaj tnam
+
+Grupo 8: Trabajo y Comunidad
+  • Vamos a trabajar → Toq' b'anb'il
+  • Trabajo en la comunidad → B'anb'il tx'otx'
+  • La comunidad es unida → Tx'otx' junam
+  • Ayudo a mi familia → Nchin k'oj alal
+
+Grupo 9: Familia
+  • Mi mamá cocina bien → Nan b'an wa' utz
+  • Mi papá trabaja mucho → Tat b'anb'il jun nmaq
+  • Vivo con mi familia → Winaq alal
+  • Amo a mi familia → Nchin utz alal
+
+Grupo 10: Comida y bebida
+  • La comida está rica → Wa' utz
+  • Tengo mucha hambre → Nchin tzaj jun nmaq
+  • El café es muy bueno → Kafe utz jun nmaq
+  • Me encanta el atol → Nchin utz atol
+  • El pozol es delicioso → Pozol utz jun nmaq
+
+... y más de 90 frases adicionales cubriendo:
+  • Viajes
+  • Historia y antepasados
+  • Naturaleza y medio ambiente
+  • Tradiciones
+  • Música y festividades
+  • Valores culturales
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CARACTERÍSTICAS ESPECIALES
+──────────────────────────
+
+✓ Búsqueda Flexible
+  Puedes escribir frases parciales. El traductor las encuentra de todas formas.
+  Ejemplo: "Buenos" también encontrará "Buenos días"
+
+✓ Reproducción de Audio
+  Cada traducción puede reproducirse en audio.
+  ¡Escucha la pronunciación correcta en Mam!
+
+✓ Interfaz Cultural
+  El diseño utiliza colores inspirados en la cultura Mam:
+  - Verde (naturaleza y bosques de Guatemala)
+  - Dorado (elemento sagrado)
+  - Rojo (tejidos tradicionales)
+
+✓ Chatbot Inteligente
+  Reconoce palabras clave y responde de manera amigable.
+  ¡Prueba escribiendo diferentes variaciones de las palabras clave!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CONSEJOS PARA MEJOR EXPERIENCIA
+───────────────────────────────
+
+1. Para traducción de audio:
+   • Necesitas conexión a internet
+   • El primer audio puede tardar unos segundos
+   • Los audios se guardan en la carpeta 'audios'
+
+2. Para mejor búsqueda:
+   • Usa la ortografía correcta en español
+   • Los acentos no son obligatorios
+   • Las mayúsculas/minúsculas no importan
+
+3. Para chatbot:
+   • Usa las palabras clave sugeridas
+   • Puedes escribir variaciones (ej: "Hola amigo")
+   • El chat reconoce palabras parciales
+
+4. Nuevas frases:
+   • Si necesitas traducir algo no disponible
+   • Puedes editar diccionario.py para agregar más frases
+   • Sigue el formato: {"es": "...", "mam": "...", "en": "..."}
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TECLAS DE ATAJO
+───────────────
+
+En el Traductor:
+  • Tab: Mover entre campos
+  • Enter: Traducir (cuando estés en el campo de entrada)
+
+En el Chatbot:
+  • Enter: Enviar mensaje
+
+═══════════════════════════════════════════════════════════════════════════════
+
+¡DISFRUTA PRESERVANDO LA LENGUA MAM! 🌿
+
+═══════════════════════════════════════════════════════════════════════════════

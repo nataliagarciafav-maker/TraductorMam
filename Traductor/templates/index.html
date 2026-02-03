@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌿 Traductor Mam - Preservando Nuestra Lengua</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- Header -->
+        <header class="header">
+            <h1>🌿 TRADUCTOR MAM 🌿</h1>
+            <p class="subtitulo">Preservando la Lengua de Nuestros Antepasados</p>
+            <button class="btn-creditos" onclick="mostrarCreditos()">ℹ️ Créditos</button>
+        </header>
+
+        <!-- Navegación de pestañas -->
+        <div class="tabs-navegacion">
+            <button class="tab-btn activo" onclick="cambiarTab(0)">🌿 Traductor</button>
+        </div>
+
+        <!-- Contenido de pestañas -->
+        <div class="tabs-contenedor">
+            
+            <!-- PESTAÑA 1: TRADUCTOR -->
+            <div class="tab-contenido activo" id="tab-0">
+                <div class="traductor-container">
+                    <div class="entrada-container">
+                        <div class="idioma-selector">
+                            <label>Selecciona el idioma que vas a escribir:</label>
+                            <div class="botones-idioma">
+                                <button class="btn-idioma activo" data-idioma="auto" onclick="seleccionarIdioma('auto')">🔄 Detectar Automático</button>
+                                <button class="btn-idioma" data-idioma="es" onclick="seleccionarIdioma('es')">🇪🇸 Español</button>
+                                <button class="btn-idioma" data-idioma="mam" onclick="seleccionarIdioma('mam')">🌿 Mam</button>
+                                <button class="btn-idioma" data-idioma="en" onclick="seleccionarIdioma('en')">🇺🇸 Inglés</button>
+                            </div>
+                        </div>
+                        <div class="entrada-texto-container">
+                            <input 
+                                type="text" 
+                                id="entrada-texto" 
+                                placeholder="Escribe algo para traducir..." 
+                                class="entrada-texto"
+                                onkeypress="if(event.key==='Enter') traducir()"
+                            >
+                            <button class="btn-traducir" onclick="traducir()">🌿 Traducir Ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="resultados-container">
+                        <!-- Español -->
+                        <div class="resultado-box espanol">
+                            <div class="resultado-header">
+                                <span class="resultado-titulo">🇪🇸 ESPAÑOL</span>
+                            </div>
+                            <div class="resultado-text" id="resultado-es">Escribe algo para traducir...</div>
+                            <button class="btn-audio" onclick="reproducirAudio('es')">🔊 Escuchar Español</button>
+                        </div>
+
+                        <!-- Mam -->
+                        <div class="resultado-box mam">
+                            <div class="resultado-header">
+                                <span class="resultado-titulo">🌿 MAM (IDIOMA SAGRADO)</span>
+                            </div>
+                            <div class="resultado-text" id="resultado-mam">Escribe algo para traducir...</div>
+                            <button class="btn-audio" onclick="reproducirAudio('mam')">🔊 Escuchar Mam</button>
+                        </div>
+
+                        <!-- Inglés -->
+                        <div class="resultado-box ingles">
+                            <div class="resultado-header">
+                                <span class="resultado-titulo">🇺🇸 INGLÉS</span>
+                            </div>
+                            <div class="resultado-text" id="resultado-en">Escribe algo para traducir...</div>
+                            <button class="btn-audio" onclick="reproducirAudio('en')">🔊 Escuchar Inglés</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>✨ Respetar la lengua es respetar la cultura ✨</p>
+        </footer>
+    </div>
+
+    <!-- Modal de Créditos -->
+    <div id="modal-creditos" class="modal" onclick="cerrarCreditos()">
+        <div class="modal-contenido" onclick="event.stopPropagation()">
+            <span class="cerrar-modal" onclick="cerrarCreditos()">&times;</span>
+            <h2 id="creditos-titulo">🌿 TRADUCTOR MAM 🌿</h2>
+            <p id="creditos-desarrollo"></p>
+            <p id="creditos-proposito"></p>
+            <p id="creditos-idiomas"></p>
+            <p id="creditos-mensaje"></p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
